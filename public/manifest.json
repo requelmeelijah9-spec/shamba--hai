@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Shamba-Hai",
+  "short_name": "Shamba-Hai",
+  "description": "Zero-trust agricultural field verification ledger and AI agronomy advisory platform for smallholder farms.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#1B5E3A",
+  "background_color": "#F8F9F7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

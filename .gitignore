@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+*.db-wal
+.env
+.env*
+!.env.example
+!backend/.env.example
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log

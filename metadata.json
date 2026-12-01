@@ -1,0 +1,6 @@
+{
+  "name": "Shamba-Hai",
+  "description": "Zero-trust agricultural field verification ledger and AI agronomy advisory platform for smallholder farms.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
